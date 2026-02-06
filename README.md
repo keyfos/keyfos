@@ -1,7 +1,7 @@
 # About me
 
 Hello, I'm Keylin. 
-I'm Data Analyst enthuasiast and Electronic Engineer.
+I'm Data Analysis enthuasiast and Electronic Engineer.
 
 ## Skills:
  * Data management by creating SQL queries.
