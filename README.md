@@ -1,21 +1,21 @@
 # About me
 
-Hello, I'm Keylin. 
+👋 Hello, I'm Keylin. 
 I'm Data Analysis enthuasiast and Electronic Engineer.
 
-## Skills:
+## 👩‍💻 Skills:
  * Data management by creating SQL queries.
  * Data analysis with Excel and Google Sheets.
  * Reports generation with Power BI and Tableau.
 
-## Tools:
+## ⚙️ Tools:
 * Languages: Python, SQL, Unix shell, C#, C
 * Database: Apache Hive, Apache Impala, Google BigQuery
 * Visualization: Power BI, Tableau
   
-## Data Analysis Projects:
+## 📈 Data Analysis Projects:
 You can find the projects I've worked on in my portafolio:
 
-## Certifications: 
+## 🎓 Certifications: 
 * Meta Data Analyst
 * Cloudera Modern Big Data Analysis with SQL
