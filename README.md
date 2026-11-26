@@ -1,9 +1,10 @@
 # About me
 
 👋 Hello, I'm Keylin. 
-I'm Data Analysis enthuasiast and Electronic Engineer.
+I'm Data Science student and Electronic Engineer.
 
 ## 👩‍💻 Skills:
+ * Data Science: EDA, diagnostic and predictive analysis.
  * Data management by creating SQL queries.
  * Data analysis with Excel and Google Sheets.
  * Reports generation with Power BI and Tableau.
